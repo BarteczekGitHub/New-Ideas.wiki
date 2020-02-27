@@ -1,6 +1,7 @@
 The attached code represents the first part of my API for buying books. 
 The project consists of three classes:
-1. Users; 2.Books; 3.Main. 
+
+1. Users;  2.Books;  3.Main. 
 In public class Main there are:
 Already initialized HashMaps: 
 
