@@ -14,8 +14,8 @@ and instances to keep future books and their prices picked by a customer:
  List<Double> listPrices 
  Double[] prices = new Double[10];
 
-I created specific methods that are being envoked by a customer  ( new or existing user ) 
-by typing in appiopirate numbers that are read by Scanner class in terminal.
+I created specific methods that are being envoked by a customer - while shopping - ( new or existing user ) 
+by typing in appropriate numbers that are read by the Scanner class in terminal.
 
 buyAdultBooks()
 buyChildrenBooks()
