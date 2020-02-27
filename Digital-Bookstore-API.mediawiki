@@ -17,9 +17,9 @@ and instances to keep future books and their prices picked by a customer:
 I created specific methods that are being envoked by a customer - while shopping - ( new or existing user ) 
 by typing in appropriate numbers that are read by the Scanner class in terminal.
 
-buyAdultBooks()
-buyChildrenBooks()
-createNewUser()
-updateUser()
-addToBasket()
-pay()
+buyAdultBooks();
+buyChildrenBooks();
+createNewUser();
+updateUser();
+addToBasket();
+pay();
