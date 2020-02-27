@@ -9,12 +9,12 @@ Already initialized HashMaps:
 
 and instances to keep future books and their prices picked by a customer:
 
-List<Object> listBasket 
-List<Double> listPrices 
-Double[] prices = new Double[10];
+ List<Object> listBasket 
+ List<Double> listPrices 
+ Double[] prices = new Double[10];
 
 I created specific methods that are being envoked by a customer  ( new or existing user ) 
-by typing in apprioprate numbers that are read by Scanner class in terminal.
+by typing in appiopirate numbers that are read by Scanner class in terminal.
 
 buyAdultBooks()
 buyChildrenBooks()
