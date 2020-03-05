@@ -1,14 +1,14 @@
 The attached code represents the first part of my API for buying books. 
-The project consists of three classes:
+The project consists of three classes and one interface with methods:
 
-1. Users;  2.Books;  3.Main. 
+1. Users;  2.Books;  3.Main; 4. Interface Methods 
 In public class Main there are:
 Already initialized HashMaps: 
 
  "Map<Integer, Users> users"  that keeps number and user;
  "Map<Integer, List<Books>> books" that keeps number and arraylist with books;
 
-and instances to keep future books and their prices picked by a customer:
+In classes: instances to keep future books and their prices picked by a customer:
 
  List<Object> listBasket 
  List<Double> listPrices 
